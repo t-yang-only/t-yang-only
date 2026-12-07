@@ -1,8 +1,9 @@
-<h1 align="center">你好，我是 yang 👋</h1>
-
 <p align="center">
-  <b>非计算机专业的大学生 · 热爱计算机 · 把想法一个个做成能跑的东西</b><br>
-  <sub>Non-CS student · tinkering with code, one working thing at a time.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="yang — 非计算机专业的大学生 · 热爱计算机 · t-yang-only · since 2021" src="assets/banner-light.svg">
+  </picture>
 </p>
 
 <p align="center">
