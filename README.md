@@ -2,7 +2,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="yang — 非计算机专业的大学生 · 热爱计算机 · t-yang-only · since 2021" src="assets/banner-light.svg">
+    <img alt="yang — 为想法而创作,因匮乏而停滞.
+
+希望有一天天马行空的想法能支持起完整项目的构建.  · t-yang-only · since 2021" src="assets/banner-light.svg">
   </picture>
 </p>
 
