@@ -2,9 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="yang — 为想法而创作,因匮乏而停滞.
-
-希望有一天天马行空的想法能支持起完整项目的构建.  · t-yang-only · since 2021" src="assets/banner-light.svg">
+    <img alt="yang — 为想法而创作,因匮乏而停滞. 希望有一天天马行空的想法能支持起完整项目的构建. · t-yang-only · since 2021" src="assets/banner-light.svg">
   </picture>
 </p>
 
@@ -20,7 +18,7 @@
 
 ---
 
-## 关于我
+## 🧭 关于我
 
 > Creating for ideas, paused by scarcity. Hoping one day my wildest ideas can power full-fledged projects.
 
@@ -30,17 +28,17 @@
 - **偏爱形态**：小而完整的实用工具——单文件、少依赖、拿来就能直接跑
 - **日常记录**：实践过程与折腾笔记整理在 [yangonly.com](https://yangonly.com)
 
-## 代表项目
+## 📌 代表项目
 
 | 项目 | 说明 |
 | :--- | :--- |
-| **[auto-skills](https://github.com/t-yang-only/auto-skills)**<br>`Python` · 当前焦点 | 多 Agent 工作流编排：技能路由与多 Agent 共享的任务账本 |
-| **[OctoNexus](https://github.com/t-yang-only/OctoNexus)**<br>`Go` · 当前焦点 | 多渠道 LLM API 聚合与中转枢纽：通道池、余额池、号池与价格用量面板 |
-| **[NetScopePLC](https://github.com/t-yang-only/NetScopePLC)**<br>`C#` `WPF` · 当前焦点 | Windows 工业网段扫描器，识别 PLC / HMI，WPF 单文件发布 |
-| **[dsh-graph-autopilot](https://github.com/t-yang-only/dsh-graph-autopilot)**<br>`TypeScript` | 目标看板插件：单条泳道串联「收集 → 执行 → 评审 → 交付」 |
-| **[nm-skills](https://github.com/t-yang-only/nm-skills)**<br>`Python` | 多 Agent 原子任务认领、排他租约与分布式工作账本 |
+| **[auto-skills](https://github.com/t-yang-only/auto-skills)**<br><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="当前焦点" src="https://img.shields.io/badge/%E7%84%A6%E7%82%B9-7C3AED?style=flat-square&labelColor=0F1624"> | 多 Agent 工作流编排：技能路由与多 Agent 共享的任务账本 |
+| **[OctoNexus](https://github.com/t-yang-only/OctoNexus)**<br><img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"> <img alt="当前焦点" src="https://img.shields.io/badge/%E7%84%A6%E7%82%B9-7C3AED?style=flat-square&labelColor=0F1624"> | 多渠道 LLM API 聚合与中转枢纽：通道池、余额池、号池与价格用量面板 |
+| **[NetScopePLC](https://github.com/t-yang-only/NetScopePLC)**<br><img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"> <img alt="WPF" src="https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=windows&logoColor=white"> <img alt="当前焦点" src="https://img.shields.io/badge/%E7%84%A6%E7%82%B9-7C3AED?style=flat-square&labelColor=0F1624"> | Windows 工业网段扫描器，识别 PLC / HMI，WPF 单文件发布 |
+| **[dsh-graph-autopilot](https://github.com/t-yang-only/dsh-graph-autopilot)**<br><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> | 目标看板插件：单条泳道串联「收集 → 执行 → 评审 → 交付」 |
+| **[nm-skills](https://github.com/t-yang-only/nm-skills)**<br><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> | 多 Agent 原子任务认领、排他租约与分布式工作账本 |
 
-## 技术栈
+## 🧰 技术栈
 
 <p align="left">
   <strong>语言与框架</strong><br>
@@ -58,7 +56,7 @@
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
 </p>
 
-## 其他仓库
+## 🗂 其他仓库
 
 除了上面的公开项目，仓库里还留有若干 **fork 与归档**仓库（逆向、学习与实验留存），以及一些用于搭建个人基础设施的私有项目——归档不等于废弃，只是暂告一段落、不再频繁改动。
 
