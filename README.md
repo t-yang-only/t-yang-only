@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="yang — 为想法而创作,因匮乏而停滞. 希望有一天天马行空的想法能支持起完整项目的构建. · t-yang-only · since 2021" src="assets/banner-light.svg">
+    <img alt="yang — 为灵感而创作，却因匮乏而暂停。希望有一天，我最疯狂的想法能推动完整的项目。 · t-yang-only · since 2021" src="assets/banner-light.svg">
   </picture>
 </p>
 
